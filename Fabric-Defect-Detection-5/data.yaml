@@ -1,0 +1,14 @@
+names:
+- Hole
+- Knot
+- Stain
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: fabric-defect-detection-8ndhb
+  url: https://universe.roboflow.com/muhammad-saad/fabric-defect-detection-8ndhb/dataset/5
+  version: 5
+  workspace: muhammad-saad
+test: ../test/images
+train: ../train/images
+val: ../valid/images
